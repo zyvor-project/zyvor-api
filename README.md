@@ -1,6 +1,6 @@
 # zyvor-api
 
-Unofficial Node.js client + CLI untuk **apiku API** (`https://api.zyvor.my.id`) — downloader, image AI, canvas generator, stalker & 560+ endpoint lainnya.
+Unofficial Node.js client untuk **apiku API** (`https://api.zyvor.my.id`) — downloader, image AI, canvas generator, stalker & 560+ endpoint lainnya.
 
 - ✅ **ESM & CommonJS** (`import` / `require` — dua-duanya jalan)
 - ✅ **Zero dependency** — Node.js >= 18 (fetch bawaan)
@@ -102,31 +102,6 @@ const params = Object.fromEntries(kv.map((s) => { const i = s.indexOf("="); retu
 const res = await api.smart(ep, params);   // otomatis GET/POST + validasi
 ```
 
-## CLI
-
-Setelah install, tersedia perintah global `zyvor`:
-
-```bash
-export ZYVOR_API_KEY=...   # hanya untuk endpoint VIP
-
-# shortcut
-zyvor enhance <image-url> [--scale=1-4] [--out=hd.png]
-zyvor tiktok <video-url> [--out=video.mp4]
-zyvor fakeff --type=solo --username=Zyyvor --lobby=5 [--out=kartu.jpg]
-zyvor fakeff --type=squad --usernames=A,B,C,D --lobby=10
-zyvor gempa [all|latest|realtime|terkini|dirasakan]
-zyvor aio <link>
-
-# endpoint list (buat /help bot)
-zyvor list                # semua endpoint per kategori + params
-zyvor list --json         # raw JSON
-zyvor search tiktok       # cari endpoint by nama/params/kategori
-
-# generic — endpoint apapun (GET/POST otomatis via --method=post)
-zyvor image/enhanzo url=https://... scale=4 --out=hd.png
-zyvor stalker/bloodstrike id=123456789
-zyvor downloader/allinonev9 url=https://... --out=media.mp4
-```
 
 ## Server-side endpoint list
 
