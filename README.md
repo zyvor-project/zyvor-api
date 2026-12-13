@@ -1,6 +1,6 @@
 # zyvor-api
 
-Unofficial Node.js client untuk **apiku API** (`https://api.zyvor.my.id`) — downloader, image AI, canvas generator, stalker & 560+ endpoint lainnya.
+**Official Node.js client** untuk **apiku API** (`https://api.zyvor.my.id`) — downloader, image AI, canvas generator, stalker & 560+ endpoint lainnya.
 
 - ✅ **ESM & CommonJS** (`import` / `require` — dua-duanya jalan)
 - ✅ **Zero dependency** — Node.js >= 18 (fetch bawaan)

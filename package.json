@@ -1,7 +1,7 @@
 {
   "name": "zyvor-api",
   "version": "1.0.0",
-  "description": "Unofficial Node.js client (ESM & CJS) untuk apiku API (api.zyvor.my.id) \u2014 downloader, image AI, canvas, stalker & 560+ endpoint",
+  "description": "Official Node.js client (ESM & CJS) untuk apiku API (api.zyvor.my.id) \u2014 downloader, image AI, canvas, stalker & 560+ endpoint",
   "type": "module",
   "main": "index.cjs",
   "module": "index.js",
