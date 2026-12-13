@@ -1,0 +1,21 @@
+{
+  "name": "zyvor-api",
+  "version": "1.0.0",
+  "description": "Unofficial Node.js client + CLI untuk apiku API (api.zyvor.my.id) — downloader, canvas, image AI, stalker & lainnya",
+  "type": "module",
+  "main": "index.cjs",
+  "module": "index.js",
+  "bin": { "zyvor": "cli.js" },
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./index.cjs"
+    },
+    "./esm": "./index.js",
+    "./cjs": "./index.cjs",
+    "./package.json": "./package.json"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["zyvor", "apiku", "downloader", "tiktok", "enhance", "canvas", "api"],
+  "license": "MIT"
+}
