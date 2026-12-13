@@ -11,7 +11,7 @@ Unofficial Node.js client + CLI untuk **apiku API** (`https://api.zyvor.my.id`) 
 ## Install
 
 ```bash
-npm install zyvor-api
+npm install github:zyvor-project/zyvor-api
 ```
 
 ```js
